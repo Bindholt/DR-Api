@@ -26,7 +26,7 @@ Der implementeres tre endpoints:
 
 1. Åbn en terminal og gå ind i projektmappen:
 ```bash
-cd DRApi
+cd DrApi
 ```
 2. Sørg for, at du har .NET SDK installeret:
 ```bash

@@ -46,8 +46,10 @@ namespace DrApi.Clients
             var response = await _httpClient.GetAsync(url);
             response.EnsureSuccessStatusCode();
 
-            var apiResponse = await response.Content.ReadFromJsonAsync<ProgramApiResponse>();
-            return apiResponse?.Programs ?? new List<ProgramApiModel>();
+            var apiResponse = await response.Content.ReadFromJsonAsync<List<ProgramApiResponse>>();
+            return apiResponse?
+                .SelectMany(r => r.Programs)
+                .ToList() ?? new List<ProgramApiModel>();
         }
     }
 }

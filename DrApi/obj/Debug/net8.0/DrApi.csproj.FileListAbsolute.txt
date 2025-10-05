@@ -32,3 +32,5 @@ C:\developer\c#\DrApi\DrApi\obj\Debug\net8.0\refint\DrApi.dll
 C:\developer\c#\DrApi\DrApi\obj\Debug\net8.0\DrApi.pdb
 C:\developer\c#\DrApi\DrApi\obj\Debug\net8.0\DrApi.genruntimeconfig.cache
 C:\developer\c#\DrApi\DrApi\obj\Debug\net8.0\ref\DrApi.dll
+C:\developer\c#\DrApi\DrApi\obj\Debug\net8.0\DrApi.sourcelink.json
+C:\developer\c#\DrApi\DrApi\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

@@ -24,22 +24,25 @@ Der implementeres tre endpoints:
 
 ## Kør projektet lokalt
 
-1. Åbn en terminal og naviger til projektets rodmappe.  
+1. Åbn en terminal og gå ind i projektmappen:
+```bash
+cd DRApi
+```
 2. Sørg for, at du har .NET SDK installeret:
 ```bash
 dotnet --version
 ```
-Byg projektet:
+3. Byg projektet:
 ```bash
 dotnet build
 ```
-Kør projektet:
+4. Kør projektet:
 ```
 dotnet run
 ```
 
 API’et kører som udgangspunkt på:
-http://localhost:5000/
+http://localhost:5147/
 
 Test endpoints ved at åbne fx:
-http://localhost:5000/api/channels
+http://localhost:5147/api/channels
